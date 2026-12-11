@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-11-21T15:10:00+02:00",
-    "prev_updated_at": "2026-11-04T08:10:41+02:00",
-    "search": "3 חדרים עד 7,000 ₪ בצפון תל אביב, הצפון הישן, לב העיר, רמת גן וגבעתיים (עד 50 דק׳ הליכה)",
+    "updated_at": "2026-12-11T14:35:16+02:00",
+    "prev_updated_at": "2026-11-21T15:10:00+02:00",
+    "search": "3 חדרים עד 7,000 ₪ בצפון תל אביב, הצפון הישן, לב העיר, רמת גן וגבעתיים (עד 50 דק׳ הליכה); ברמת גן – ללא הגבלת מרחק, עם זמני הליכה לתיכוני בליך ואהל שם",
     "school": {
       "name": "בית הספר",
       "lat": 32.08849,
@@ -139,7 +139,21 @@
       "above": 1.1,
       "text": "מתחת לשוק < 90% מהחציון; סביב השוק 90–110%; מעל > 110%. בלי נתון שכונתי – השוואה לחציון הדירות במפה."
     },
-    "image_note": "image = first photo of the ad on Yad2 (img.yad2.co.il), hotlinked; verified HTTP 200 image/jpeg on 2026-10-31. Missing = the ad has no photos (gray placeholder)."
+    "image_note": "image = first photo of the ad on Yad2 (img.yad2.co.il), hotlinked; verified HTTP 200 image/jpeg on 2026-10-31. Missing = the ad has no photos (gray placeholder).",
+    "schools": {
+      "blich": {
+        "name": "תיכון בליך",
+        "lat": 32.0558707,
+        "lon": 34.8174086,
+        "source": "OpenStreetMap / Nominatim (amenity=school, המאה ואחד, רמת חן)"
+      },
+      "ohel": {
+        "name": "תיכון אהל שם",
+        "lat": 32.0961224,
+        "lon": 34.8164583,
+        "source": "OpenStreetMap / Nominatim (amenity=school, רוקח, ותיקים)"
+      }
+    }
   },
   "listings": [
     {
@@ -1547,7 +1561,11 @@
         "checked_at": "2026-11-01",
         "note": "מספר הבית לא פורסם, לכן לא ניתן לבדוק את הבניין. לא נמצאה תכנית פינוי-בינוי לכל הרחוב ברשימות התכניות."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/01/2_6/o/y2_1pa_010384_20261001133244.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/01/2_6/o/y2_1pa_010384_20261001133244.jpeg",
+      "walk_blich_m": 3747,
+      "walk_blich_min": 50,
+      "walk_ohel_m": 2046,
+      "walk_ohel_min": 27
     },
     {
       "id": "rg21",
@@ -1587,7 +1605,11 @@
         "note": "לא נמצאה תכנית לכתובת. בסמוך מקודם פינוי-בינוי ביאליק 13 / המעגל 37–39.",
         "nearby_plan": "ביאליק 13 / המעגל 37–39 (בקידום)"
       },
-      "image": "https://img.yad2.co.il/Pic/202605/18/2_2/o/y2_1_06082_20260518190816.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202605/18/2_2/o/y2_1_06082_20260518190816.jpeg",
+      "walk_blich_m": 3647,
+      "walk_blich_min": 49,
+      "walk_ohel_m": 2128,
+      "walk_ohel_min": 28
     },
     {
       "id": "rg23",
@@ -1626,7 +1648,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/08/2_2/o/y2_1_04992_20261008201802.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/08/2_2/o/y2_1_04992_20261008201802.jpeg",
+      "walk_blich_m": 4920,
+      "walk_blich_min": 66,
+      "walk_ohel_m": 900,
+      "walk_ohel_min": 12
     },
     {
       "id": "rg26",
@@ -1665,7 +1691,11 @@
         "checked_at": "2026-11-01",
         "note": "מספר הבית לא פורסם, לכן לא ניתן לבדוק את הבניין. לא נמצאה תכנית פינוי-בינוי לכל הרחוב ברשימות התכניות."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/04/2_6/o/y2_1pa_010334_20261004115111.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/04/2_6/o/y2_1pa_010334_20261004115111.jpeg",
+      "walk_blich_m": 4809,
+      "walk_blich_min": 64,
+      "walk_ohel_m": 1395,
+      "walk_ohel_min": 19
     },
     {
       "id": "rg40",
@@ -1704,7 +1734,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/05/2_2/o/y2_1pa_010521_20261005125551.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/05/2_2/o/y2_1pa_010521_20261005125551.jpeg",
+      "walk_blich_m": 4041,
+      "walk_blich_min": 54,
+      "walk_ohel_m": 1925,
+      "walk_ohel_min": 26
     },
     {
       "id": "rg44",
@@ -1748,7 +1782,11 @@
         "note": "מספר הבית לא פורסם. ביאליק 99–103 בתכנית פינוי-בינוי מאושרת (רג/1677) – חשוב לברר את המספר.",
         "nearby_plan": "רג/1677 ביאליק 99–103 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202610/14/2_6/o/y2_2_HRk4OjT342_20261014.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/14/2_6/o/y2_2_HRk4OjT342_20261014.jpeg",
+      "walk_blich_m": 4244,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1605,
+      "walk_ohel_min": 21
     },
     {
       "id": "rg47",
@@ -1787,7 +1825,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/31/2_2/o/y2_2_09322_20261031112821.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/31/2_2/o/y2_2_09322_20261031112821.jpeg",
+      "walk_blich_m": 5082,
+      "walk_blich_min": 68,
+      "walk_ohel_m": 1338,
+      "walk_ohel_min": 18
     },
     {
       "id": "rg50",
@@ -1827,7 +1869,11 @@
         "note": "לא נמצאה תכנית לכתובת. בסמוך מקודם פינוי-בינוי ביאליק 13 / המעגל 37–39.",
         "nearby_plan": "ביאליק 13 / המעגל 37–39 (בקידום)"
       },
-      "image": "https://img.yad2.co.il/Pic/202609/28/2_2/o/y2_1pa_010728_20260928072938.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202609/28/2_2/o/y2_1pa_010728_20260928072938.jpeg",
+      "walk_blich_m": 3620,
+      "walk_blich_min": 48,
+      "walk_ohel_m": 2155,
+      "walk_ohel_min": 29
     },
     {
       "id": "rg51",
@@ -1866,7 +1912,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/30/2_2/o/y2_2_07423_20261030210839.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/30/2_2/o/y2_2_07423_20261030210839.jpeg",
+      "walk_blich_m": 4714,
+      "walk_blich_min": 63,
+      "walk_ohel_m": 1022,
+      "walk_ohel_min": 14
     },
     {
       "id": "rg52",
@@ -1906,7 +1956,11 @@
         "note": "מספר הבית לא פורסם. ביאליק 99–103 בתכנית פינוי-בינוי מאושרת (רג/1677) – חשוב לברר את המספר.",
         "nearby_plan": "רג/1677 ביאליק 99–103 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202610/05/2_6/o/y2_4_Csl3aJlgWT_20261005.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/05/2_6/o/y2_4_Csl3aJlgWT_20261005.jpeg",
+      "walk_blich_m": 4244,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1605,
+      "walk_ohel_min": 21
     },
     {
       "id": "rg61",
@@ -1945,7 +1999,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/29/2_2/o/y2_1pa_010726_20261029194200.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/29/2_2/o/y2_1pa_010726_20261029194200.jpeg",
+      "walk_blich_m": 3774,
+      "walk_blich_min": 50,
+      "walk_ohel_m": 2398,
+      "walk_ohel_min": 32
     },
     {
       "id": "rg62",
@@ -1983,7 +2041,11 @@
         "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
         "checked_at": "2026-11-01",
         "note": "אין תכנית מאושרת או מופקדת לכתובת. \"מתחם שפירא\" במאגר הממשלתי בתכנון סטטוטורי מוקדם."
-      }
+      },
+      "walk_blich_m": 4107,
+      "walk_blich_min": 55,
+      "walk_ohel_m": 2452,
+      "walk_ohel_min": 33
     },
     {
       "id": "rg65",
@@ -2022,7 +2084,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/29/2_2/o/y2_1pa_010470_20261029132731.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/29/2_2/o/y2_1pa_010470_20261029132731.jpeg",
+      "walk_blich_m": 3980,
+      "walk_blich_min": 53,
+      "walk_ohel_m": 1986,
+      "walk_ohel_min": 26
     },
     {
       "id": "rg67",
@@ -2061,7 +2127,11 @@
         "checked_at": "2026-11-01",
         "note": "מספר הבית לא פורסם. ברחוב מקודמת תכנית רג/1897 (שכונת הראשונים, בבדיקת תנאי סף, לא הופקדה)."
       },
-      "image": "https://img.yad2.co.il/Pic/202607/01/2_6/o/y2_1pa_010926_20260701121902.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202607/01/2_6/o/y2_1pa_010926_20260701121902.jpeg",
+      "walk_blich_m": 4222,
+      "walk_blich_min": 56,
+      "walk_ohel_m": 2561,
+      "walk_ohel_min": 34
     },
     {
       "id": "rg80",
@@ -2100,7 +2170,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/15/2_2/o/y2_1pa_010639_20261015125304.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/15/2_2/o/y2_1pa_010639_20261015125304.jpeg",
+      "walk_blich_m": 3957,
+      "walk_blich_min": 53,
+      "walk_ohel_m": 1701,
+      "walk_ohel_min": 23
     },
     {
       "id": "rg82",
@@ -2144,7 +2218,11 @@
         "note": "מספר הבית לא פורסם. ביאליק 99–103 בתכנית פינוי-בינוי מאושרת (רג/1677) – חשוב לברר את המספר.",
         "nearby_plan": "רג/1677 ביאליק 99–103 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202610/12/2_6/o/y2_1pa_010927_20261012170525.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/12/2_6/o/y2_1pa_010927_20261012170525.jpeg",
+      "walk_blich_m": 4244,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1605,
+      "walk_ohel_min": 21
     },
     {
       "id": "rg84",
@@ -2183,7 +2261,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/24/2_2/o/y2_1pa_010255_20261024205935.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/24/2_2/o/y2_1pa_010255_20261024205935.jpeg",
+      "walk_blich_m": 3705,
+      "walk_blich_min": 49,
+      "walk_ohel_m": 2243,
+      "walk_ohel_min": 30
     },
     {
       "id": "rg94",
@@ -2222,7 +2304,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202602/07/2_2/o/y2_1pa_010301_20260207232146.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202602/07/2_2/o/y2_1pa_010301_20260207232146.jpeg",
+      "walk_blich_m": 3946,
+      "walk_blich_min": 53,
+      "walk_ohel_m": 1829,
+      "walk_ohel_min": 24
     },
     {
       "id": "rg95",
@@ -2266,7 +2352,11 @@
         "note": "לא בתחום תכנית. בניין סמוך לתכניות פינוי-בינוי מאושרות רג/1677 ורג/1601/א (ביאליק 99–103).",
         "nearby_plan": "רג/1677 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202610/08/2_2/o/y2_1pa_010645_20261008152903.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/08/2_2/o/y2_1pa_010645_20261008152903.jpeg",
+      "walk_blich_m": 4094,
+      "walk_blich_min": 55,
+      "walk_ohel_m": 1638,
+      "walk_ohel_min": 22
     },
     {
       "id": "rg115",
@@ -2310,7 +2400,11 @@
         "note": "לא בתחום תכנית. ממול: הגפן 8–10 (תכנית מאושרת), ובסמוך רג/1884 חירות 10–16 / הגפן 13–15 (בהפקדה).",
         "nearby_plan": "רג/1884 (בהפקדה)"
       },
-      "image": "https://img.yad2.co.il/Pic/202610/16/2_2/o/y2_1pa_010777_20261016175111.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/16/2_2/o/y2_1pa_010777_20261016175111.jpeg",
+      "walk_blich_m": 4856,
+      "walk_blich_min": 65,
+      "walk_ohel_m": 1168,
+      "walk_ohel_min": 16
     },
     {
       "id": "rg118",
@@ -2354,7 +2448,11 @@
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
       "image": "https://img.yad2.co.il/Pic/202611/06/2_2/o/y2_1pa_010583_20261106015456.jpeg",
-      "notes": "פורסמה מחדש. שכר דירה 6,400 גמיש. ארנונה 860 לחודשיים, ועד 100 ₪. מתאימה לשותפים ומשפחה."
+      "notes": "פורסמה מחדש. שכר דירה 6,400 גמיש. ארנונה 860 לחודשיים, ועד 100 ₪. מתאימה לשותפים ומשפחה.",
+      "walk_blich_m": 4176,
+      "walk_blich_min": 56,
+      "walk_ohel_m": 1697,
+      "walk_ohel_min": 23
     },
     {
       "id": "rg130",
@@ -2393,7 +2491,11 @@
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
       },
-      "image": "https://img.yad2.co.il/Pic/202610/06/2_2/o/y2_1pa_010672_20261006192843.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202610/06/2_2/o/y2_1pa_010672_20261006192843.jpeg",
+      "walk_blich_m": 4698,
+      "walk_blich_min": 63,
+      "walk_ohel_m": 1270,
+      "walk_ohel_min": 17
     },
     {
       "id": "rg132",
@@ -2433,7 +2535,11 @@
         "note": "מספר הבית לא פורסם. ביאליק 99–103 בתכנית פינוי-בינוי מאושרת (רג/1677) – חשוב לברר את המספר.",
         "nearby_plan": "רג/1677 ביאליק 99–103 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202606/17/2_6/o/y2_1pa_010265_20260617001953.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202606/17/2_6/o/y2_1pa_010265_20260617001953.jpeg",
+      "walk_blich_m": 4244,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1605,
+      "walk_ohel_min": 21
     },
     {
       "id": "gv146",
@@ -3227,7 +3333,11 @@
         "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
         "checked_at": "2026-11-01",
         "note": "לא נמצאה תכנית פינוי-בינוי מאושרת או מופקדת לכתובת ברשימות התכניות הציבוריות. בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
-      }
+      },
+      "walk_blich_m": 4248,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 2235,
+      "walk_ohel_min": 30
     },
     {
       "id": "gv229",
@@ -3344,7 +3454,11 @@
         "checked_at": "2026-11-02",
         "note": "הכתובת לא מופיעה ברשימת התכניות. ברחוב ארלוזורוב יש תכנית פינוי-בינוי מאושרת (מתחם ארלוזורוב–שמחה–המתמיד, רג/1862) – לא ידוע אם הבניין כלול, כדאי לברר.",
         "nearby_plan": "מתחם ארלוזורוב–שמחה–המתמיד (רג/1862, מאושרת)"
-      }
+      },
+      "walk_blich_m": 3486,
+      "walk_blich_min": 46,
+      "walk_ohel_m": 2321,
+      "walk_ohel_min": 31
     },
     {
       "id": "rg-arl1",
@@ -3384,7 +3498,11 @@
         "checked_at": "2026-11-02",
         "note": "הכתובת לא מופיעה ברשימת התכניות. ברחוב ארלוזורוב יש תכנית פינוי-בינוי מאושרת (מתחם ארלוזורוב–שמחה–המתמיד, רג/1862) – לא ידוע אם הבניין כלול, כדאי לברר.",
         "nearby_plan": "מתחם ארלוזורוב–שמחה–המתמיד (רג/1862, מאושרת)"
-      }
+      },
+      "walk_blich_m": 3340,
+      "walk_blich_min": 45,
+      "walk_ohel_m": 2306,
+      "walk_ohel_min": 31
     },
     {
       "id": "rg-ah34",
@@ -3423,7 +3541,11 @@
         "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
         "checked_at": "2026-11-02",
         "note": "אבא הלל 34 לא מופיע ברשימת תכניות ההתחדשות (התכניות ברחוב הן במספרים 63–65 ו-104–140). בקשות היתר/תמ\"א 38 לבניין לא נבדקו."
-      }
+      },
+      "walk_blich_m": 4903,
+      "walk_blich_min": 65,
+      "walk_ohel_m": 1456,
+      "walk_ohel_min": 19
     },
     {
       "id": "gv-hpz",
@@ -3503,7 +3625,11 @@
           "date": "2026-11-03",
           "price": 6900
         }
-      ]
+      ],
+      "walk_blich_m": 4315,
+      "walk_blich_min": 58,
+      "walk_ohel_m": 1879,
+      "walk_ohel_min": 25
     },
     {
       "rooms": 3,
@@ -3543,7 +3669,11 @@
           "date": "2026-11-03",
           "price": 5750
         }
-      ]
+      ],
+      "walk_blich_m": 3726,
+      "walk_blich_min": 50,
+      "walk_ohel_m": 2454,
+      "walk_ohel_min": 33
     },
     {
       "rooms": 3,
@@ -3624,7 +3754,11 @@
           "date": "2026-11-04",
           "price": 6200
         }
-      ]
+      ],
+      "walk_blich_m": 4925,
+      "walk_blich_min": 66,
+      "walk_ohel_m": 811,
+      "walk_ohel_min": 11
     },
     {
       "rooms": 3,
@@ -3860,7 +3994,11 @@
         "checked_at": "2026-11-21",
         "note": "לא נבדקה תכנית מפורטת לכתובת בסבב זה. במודעה הבניין מסומן כבניין עמודים."
       },
-      "image": "https://img.yad2.co.il/Pic/202611/12/2_6/o/y2_1pa_010308_20261112104346.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202611/12/2_6/o/y2_1pa_010308_20261112104346.jpeg",
+      "walk_blich_m": 5022,
+      "walk_blich_min": 67,
+      "walk_ohel_m": 1604,
+      "walk_ohel_min": 21
     },
     {
       "id": "rg-bl94",
@@ -3901,7 +4039,2182 @@
         "note": "הכתובת עצמה לא נמצאה בתחום תכנית פינוי-בינוי ידועה. בניין סמוך לתכניות מאושרות רג/1677 ורג/1601/א (ביאליק 99–103).",
         "nearby_plan": "רג/1677 (בתוקף)"
       },
-      "image": "https://img.yad2.co.il/Pic/202611/15/2_2/o/y2_1pa_010046_20261115130641.jpeg"
+      "image": "https://img.yad2.co.il/Pic/202611/15/2_2/o/y2_1pa_010046_20261115130641.jpeg",
+      "walk_blich_m": 4616,
+      "walk_blich_min": 62,
+      "walk_ohel_m": 1691,
+      "walk_ohel_min": 23
+    },
+    {
+      "id": "rg-5pqq5a2o",
+      "addr": "נחלת יוסף 3",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6500,
+      "rooms": 3,
+      "sqm": "120",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/5pqq5a2o",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.080169,
+      "lon": 34.816506,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם קריניצי–נחלת יוסף (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם קריניצי–נחלת יוסף (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/08/2_2/o/y2_1pa_010967_20261208124402.jpeg",
+      "line_m": 3106,
+      "walk_m": 3699,
+      "walk_min": 49,
+      "walk_blich_m": 3604,
+      "walk_blich_min": 48,
+      "walk_ohel_m": 2275,
+      "walk_ohel_min": 30
+    },
+    {
+      "id": "rg-w9akw1bc",
+      "addr": "הדקלים 13",
+      "hood": "שכונת גפן",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "1",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/w9akw1bc",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.088552,
+      "lon": 34.808762,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/08/2_2/o/y2_1pa_010284_20261108184021.jpeg",
+      "line_m": 2235,
+      "walk_m": 2788,
+      "walk_min": 37,
+      "walk_blich_m": 4883,
+      "walk_blich_min": 65,
+      "walk_ohel_m": 1363,
+      "walk_ohel_min": 18
+    },
+    {
+      "id": "rg-zbb352ru",
+      "addr": "רש\"י 15",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5900,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "0",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/zbb352ru",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/pr1VIcADdAb",
+      "lat": 32.091286,
+      "lon": 34.818295,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5900
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי רש\"י – אבא הלל (בהפקדה/מאושר)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי רש\"י – אבא הלל (בהפקדה/מאושר)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/10/2_2/o/y2_1_03192_20261210162524.jpeg",
+      "line_m": 3148,
+      "walk_m": 4047,
+      "walk_min": 54,
+      "walk_blich_m": 4718,
+      "walk_blich_min": 63,
+      "walk_ohel_m": 781,
+      "walk_ohel_min": 10
+    },
+    {
+      "id": "rg-qdgrt8cs",
+      "addr": "הרצל 4",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4600,
+      "rooms": 3,
+      "sqm": "71",
+      "floor": "1",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/qdgrt8cs",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.080694,
+      "lon": 34.819601,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/08/2_2/o/y2_1pa_010852_20261208202049.jpeg",
+      "line_m": 3370,
+      "walk_m": 3980,
+      "walk_min": 53,
+      "walk_blich_m": 3373,
+      "walk_blich_min": 45,
+      "walk_ohel_m": 2099,
+      "walk_ohel_min": 28
+    },
+    {
+      "id": "rg-ruw0wwnm",
+      "addr": "שדרות ירושלים 104",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6200,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ruw0wwnm",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.074669,
+      "lon": 34.831777,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6200
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/16/2_2/o/y2_1_09354_20261116060526.jpeg",
+      "line_m": 4664,
+      "walk_m": 5436,
+      "walk_min": 72,
+      "walk_blich_m": 3322,
+      "walk_blich_min": 44,
+      "walk_ohel_m": 3423,
+      "walk_ohel_min": 46
+    },
+    {
+      "id": "rg-xr70wejy",
+      "addr": "קריניצי 13",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "65",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/xr70wejy",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.079788,
+      "lon": 34.816367,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי קריניצי – נחלת יוסף / הרצל (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי קריניצי – נחלת יוסף / הרצל (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_3pa_010939_20261201145141.jpeg",
+      "line_m": 3106,
+      "walk_m": 3615,
+      "walk_min": 48,
+      "walk_blich_m": 3498,
+      "walk_blich_min": 47,
+      "walk_ohel_m": 2380,
+      "walk_ohel_min": 32
+    },
+    {
+      "id": "rg-5a1c55fa",
+      "addr": "הירדן 96",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5200,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "1",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/5a1c55fa",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/qUeqfhNH8XH",
+      "lat": 32.05967,
+      "lon": 34.827943,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5200
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נווה יהושע והירדן (רג/1255, בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נווה יהושע והירדן (רג/1255, בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/26/2_2/o/y2_1_09204_20261126194030.jpeg",
+      "line_m": 5159,
+      "walk_m": 6624,
+      "walk_min": 88,
+      "walk_blich_m": 1359,
+      "walk_blich_min": 18,
+      "walk_ohel_m": 5026,
+      "walk_ohel_min": 67
+    },
+    {
+      "id": "rg-jhcdjsiw",
+      "addr": "הירדן 87",
+      "hood": "נווה יהושע, ערמונים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "90",
+      "floor": "6",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "חניה",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/jhcdjsiw",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/KhpOhcBgmPX",
+      "lat": 32.0647566407767,
+      "lon": 34.8284253883495,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (הירדן 84-88 (רג/1840, תוספת יח\"ד)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "הירדן 84-88 (רג/1840, תוספת יח\"ד)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/04/2_6/o/y2_1pa_010585_20261104114555.jpeg",
+      "line_m": 4866,
+      "walk_m": 5975,
+      "walk_min": 80,
+      "walk_blich_m": 1961,
+      "walk_blich_min": 26,
+      "walk_ohel_m": 4464,
+      "walk_ohel_min": 60
+    },
+    {
+      "id": "rg-ok4n84ye",
+      "addr": "דרך זאב ז'בוטינסקי 125",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6150,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ok4n84ye",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.089709,
+      "lon": 34.818403,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6150
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/09/2_2/o/y2_1pa_010057_20261209184914.jpeg",
+      "line_m": 3146,
+      "walk_m": 4018,
+      "walk_min": 54,
+      "walk_blich_m": 4608,
+      "walk_blich_min": 61,
+      "walk_ohel_m": 1008,
+      "walk_ohel_min": 13
+    },
+    {
+      "id": "rg-r4g4d0ur",
+      "addr": "דרך זאב ז'בוטינסקי (מספר לא פורסם)",
+      "hood": "שכונת חשמונאים, מרכז העיר א",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "5",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/r4g4d0ur",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0868888834356,
+      "lon": 34.8127594785276,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת (מספר הבית לא פורסם, לכן הבדיקה חלקית). בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/10/2_6/o/y2_1pa_010324_20261210125003.jpeg",
+      "line_m": 2618,
+      "walk_m": 3236,
+      "walk_min": 43,
+      "walk_blich_m": 4301,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1363,
+      "walk_ohel_min": 18
+    },
+    {
+      "id": "rg-zjrslvrk",
+      "addr": "דרך אבא הלל 140",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "90",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/zjrslvrk",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.093846,
+      "lon": 34.818258,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי אבא הלל – חרות (בהפקדה/מאושר)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי אבא הלל – חרות (בהפקדה/מאושר)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/09/2_2/o/y2_1pa_010982_20261209115658.jpeg",
+      "line_m": 3186,
+      "walk_m": 3877,
+      "walk_min": 52,
+      "walk_blich_m": 5064,
+      "walk_blich_min": 68,
+      "walk_ohel_m": 611,
+      "walk_ohel_min": 8
+    },
+    {
+      "id": "rg-jzl01ozm",
+      "addr": "אמנון ותמר 26",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6000,
+      "rooms": 3,
+      "sqm": "330",
+      "floor": "0",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "דו משפחתי",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/jzl01ozm",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.071136,
+      "lon": 34.826786,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/08/2_2/o/y2_1pa_010846_20261208224137.jpeg",
+      "line_m": 4381,
+      "walk_m": 5383,
+      "walk_min": 72,
+      "walk_blich_m": 2306,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3781,
+      "walk_ohel_min": 50
+    },
+    {
+      "id": "rg-mvu8qj4k",
+      "addr": "הירדן 65",
+      "hood": "נווה יהושע, ערמונים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5000,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "5",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/mvu8qj4k",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/t9moc22y3Ss",
+      "lat": 32.0647566407767,
+      "lon": 34.8284253883495,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נווה יהושע והירדן (רג/1255, בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נווה יהושע והירדן (רג/1255, בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/07/2_6/o/y2_1pa_010209_20261207181922.jpeg",
+      "line_m": 4866,
+      "walk_m": 5975,
+      "walk_min": 80,
+      "walk_blich_m": 1961,
+      "walk_blich_min": 26,
+      "walk_ohel_m": 4464,
+      "walk_ohel_min": 60
+    },
+    {
+      "id": "rg-ejbms671",
+      "addr": "עלומים 11",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5600,
+      "rooms": 3,
+      "sqm": "85",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ejbms671",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.063442,
+      "lon": 34.821759,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/07/2_2/o/y2_1_05461_20261207191139.jpeg",
+      "line_m": 4442,
+      "walk_m": 5587,
+      "walk_min": 74,
+      "walk_blich_m": 1311,
+      "walk_blich_min": 17,
+      "walk_ohel_m": 4449,
+      "walk_ohel_min": 59
+    },
+    {
+      "id": "rg-7kr7u2sf",
+      "addr": "חרושת 11",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5800,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/7kr7u2sf",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.091641,
+      "lon": 34.818906,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/06/2_6/o/y2_1pa_010846_20261206160153.jpeg",
+      "line_m": 3210,
+      "walk_m": 4077,
+      "walk_min": 54,
+      "walk_blich_m": 4772,
+      "walk_blich_min": 64,
+      "walk_ohel_m": 811,
+      "walk_ohel_min": 11
+    },
+    {
+      "id": "rg-kzq7h3rl",
+      "addr": "שרה אהרונסון 39",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6800,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/kzq7h3rl",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/yn8eM5jpJjH",
+      "lat": 32.061138,
+      "lon": 34.825864,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם אהרונסון–הירדן (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם אהרונסון–הירדן (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/25/2_6/o/y2_5pa_010536_20261125112455.jpeg",
+      "line_m": 4904,
+      "walk_m": 6185,
+      "walk_min": 82,
+      "walk_blich_m": 1333,
+      "walk_blich_min": 18,
+      "walk_ohel_m": 5057,
+      "walk_ohel_min": 67
+    },
+    {
+      "id": "rg-hcftr5sl",
+      "addr": "דרך זאב ז'בוטינסקי 81",
+      "hood": "שכונת גפן",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "68",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/hcftr5sl",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.087579,
+      "lon": 34.812953,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010587_20261122164800.jpeg",
+      "line_m": 2632,
+      "walk_m": 3262,
+      "walk_min": 43,
+      "walk_blich_m": 4544,
+      "walk_blich_min": 61,
+      "walk_ohel_m": 1254,
+      "walk_ohel_min": 17
+    },
+    {
+      "id": "rg-r2cu609b",
+      "addr": "שדרות ירושלים 78",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4800,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/r2cu609b",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.074378,
+      "lon": 34.828511,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/02/2_2/o/y2_1pa_010531_20261202200427.jpeg",
+      "line_m": 4386,
+      "walk_m": 5125,
+      "walk_min": 68,
+      "walk_blich_m": 3054,
+      "walk_blich_min": 41,
+      "walk_ohel_m": 3300,
+      "walk_ohel_min": 44
+    },
+    {
+      "id": "rg-tmd2nadw",
+      "addr": "ביאליק 28",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "65",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/tmd2nadw",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.081646,
+      "lon": 34.815037,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי ביאליק (ידע עם / בנימין) – לברר) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי ביאליק (ידע עם / בנימין) – לברר"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/30/2_2/o/y2_1pa_010580_20261130170759.jpeg",
+      "line_m": 2927,
+      "walk_m": 3512,
+      "walk_min": 47,
+      "walk_blich_m": 3623,
+      "walk_blich_min": 48,
+      "walk_ohel_m": 2068,
+      "walk_ohel_min": 28
+    },
+    {
+      "id": "rg-7j91q0gf",
+      "addr": "דרך נגבה 53",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/7j91q0gf",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.070298,
+      "lon": 34.828129,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נגבה 52-56 (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נגבה 52-56 (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/08/2_6/o/y2_2pa_010908_20261208115641.jpeg",
+      "line_m": 4536,
+      "walk_m": 5629,
+      "walk_min": 75,
+      "walk_blich_m": 2347,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3896,
+      "walk_ohel_min": 52
+    },
+    {
+      "id": "rg-2y9uu6kf",
+      "addr": "בר כוכבא 30",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 7000,
+      "rooms": 3,
+      "sqm": "90",
+      "floor": "4",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "דופלקס",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/2y9uu6kf",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.070802,
+      "lon": 34.825415,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 7000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/22/2_2/o/y2_1pa_010247_20261122012203.jpeg",
+      "line_m": 4282,
+      "walk_m": 5311,
+      "walk_min": 71,
+      "walk_blich_m": 2123,
+      "walk_blich_min": 28,
+      "walk_ohel_m": 3613,
+      "walk_ohel_min": 48
+    },
+    {
+      "id": "rg-eflew440",
+      "addr": "סוקולוב (מספר לא פורסם)",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6600,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/eflew440",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.092278875,
+      "lon": 34.8196956666667,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם סוקולוב / העמל (רג/1822, רג/1916)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם סוקולוב / העמל (רג/1822, רג/1916)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202506/20/2_6/o/y2_2_fwaD8kv6Sa_20250620.jpeg",
+      "line_m": 3292,
+      "walk_m": 4147,
+      "walk_min": 55,
+      "walk_blich_m": 4810,
+      "walk_blich_min": 64,
+      "walk_ohel_m": 765,
+      "walk_ohel_min": 10
+    },
+    {
+      "id": "rg-0p2kc996",
+      "addr": "פנחס רוטנברג 46",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6200,
+      "rooms": 3,
+      "sqm": "85",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/0p2kc996",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.063494,
+      "lon": 34.826554,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6200
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/09/2_2/o/y2_1pa_010541_20261109185728.jpeg",
+      "line_m": 4798,
+      "walk_m": 5912,
+      "walk_min": 79,
+      "walk_blich_m": 1731,
+      "walk_blich_min": 23,
+      "walk_ohel_m": 4641,
+      "walk_ohel_min": 62
+    },
+    {
+      "id": "rg-tg59yz31",
+      "addr": "הזיתים 25",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4950,
+      "rooms": 3,
+      "sqm": "85",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/tg59yz31",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.08133,
+      "lon": 34.819676,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4950
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/01/2_6/o/y2_1pa_010945_20261201130416.jpeg",
+      "line_m": 3359,
+      "walk_m": 4123,
+      "walk_min": 55,
+      "walk_blich_m": 3617,
+      "walk_blich_min": 48,
+      "walk_ohel_m": 2012,
+      "walk_ohel_min": 27
+    },
+    {
+      "id": "rg-35cr5t07",
+      "addr": "דרך אבא הלל 68",
+      "hood": "שכונת גפן",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6800,
+      "rooms": 3,
+      "sqm": "83",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/35cr5t07",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.090208,
+      "lon": 34.810865,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי אבא הלל – חרות (בהפקדה/מאושר)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי אבא הלל – חרות (בהפקדה/מאושר)"
+      },
+      "line_m": 2440,
+      "walk_m": 3067,
+      "walk_min": 41,
+      "walk_blich_m": 4922,
+      "walk_blich_min": 66,
+      "walk_ohel_m": 1023,
+      "walk_ohel_min": 14
+    },
+    {
+      "id": "rg-grte2mci",
+      "addr": "דרך זאב ז'בוטינסקי 91",
+      "hood": "שכונת גפן",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5600,
+      "rooms": 3,
+      "sqm": "90",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/grte2mci",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.088242,
+      "lon": 34.813979,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/11/2_2/o/y2_1pa_010730_20261111100448.jpeg",
+      "line_m": 2727,
+      "walk_m": 3384,
+      "walk_min": 45,
+      "walk_blich_m": 4518,
+      "walk_blich_min": 60,
+      "walk_ohel_m": 1203,
+      "walk_ohel_min": 16
+    },
+    {
+      "id": "rg-pxsaolku",
+      "addr": "העלייה הראשונה 5",
+      "hood": "נווה יהושע, ערמונים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4950,
+      "rooms": 3,
+      "sqm": "56",
+      "floor": "3",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/pxsaolku",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.059165,
+      "lon": 34.834496,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4950
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/13/2_2/o/y2_1pa_010633_20261113210659.jpeg",
+      "line_m": 5688,
+      "walk_m": 7197,
+      "walk_min": 96,
+      "walk_blich_m": 1928,
+      "walk_blich_min": 26,
+      "walk_ohel_m": 5370,
+      "walk_ohel_min": 72
+    },
+    {
+      "id": "rg-7edjqrk6",
+      "addr": "דרך נגבה (מספר לא פורסם)",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/7edjqrk6",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0701810860215,
+      "lon": 34.8278578064516,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נגבה 52-56 (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נגבה 52-56 (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/27/2_6/o/y2_1pa_010234_20261127131436.jpeg",
+      "line_m": 4519,
+      "walk_m": 5604,
+      "walk_min": 75,
+      "walk_blich_m": 2322,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3849,
+      "walk_ohel_min": 51
+    },
+    {
+      "id": "rg-qszu69ww",
+      "addr": "המעגל 22",
+      "hood": "שכונת חשמונאים, מרכז העיר א",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5800,
+      "rooms": 3,
+      "sqm": "100",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/qszu69ww",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/wS8mt1mXcfd",
+      "lat": 32.0818525517241,
+      "lon": 34.8132927241379,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/15/2_6/o/o2_6_1_04497_20261115114138.jpg",
+      "line_m": 2762,
+      "walk_m": 3377,
+      "walk_min": 45,
+      "walk_blich_m": 3775,
+      "walk_blich_min": 50,
+      "walk_ohel_m": 1999,
+      "walk_ohel_min": 27
+    },
+    {
+      "id": "rg-ysiyhm8a",
+      "addr": "הרא\"ה 167",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "58",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ysiyhm8a",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.074101,
+      "lon": 34.825134,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/04/2_2/o/y2_1_01546_20261104111509.jpeg",
+      "line_m": 4102,
+      "walk_m": 4848,
+      "walk_min": 65,
+      "walk_blich_m": 2534,
+      "walk_blich_min": 34,
+      "walk_ohel_m": 3206,
+      "walk_ohel_min": 43
+    },
+    {
+      "id": "rg-mtxjfsbj",
+      "addr": "מרים 11",
+      "hood": "שכונת חשמונאים, מרכז העיר א",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4600,
+      "rooms": 3,
+      "sqm": "66",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/mtxjfsbj",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.078222,
+      "lon": 34.81362,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/25/2_6/o/y2_1pa_010775_20261125172601.jpeg",
+      "line_m": 2925,
+      "walk_m": 3489,
+      "walk_min": 47,
+      "walk_blich_m": 3350,
+      "walk_blich_min": 45,
+      "walk_ohel_m": 2424,
+      "walk_ohel_min": 32
+    },
+    {
+      "id": "rg-p8vn4hac",
+      "addr": "קריניצי 57",
+      "hood": "שכונת יהלום, מרכז העיר ב",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5300,
+      "rooms": 3,
+      "sqm": "85",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/p8vn4hac",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.083644,
+      "lon": 34.819171,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5300
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי קריניצי – נחלת יוסף / הרצל (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי קריניצי – נחלת יוסף / הרצל (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/23/2_6/o/y2_1pa_010830_20261123131258.jpeg",
+      "line_m": 3260,
+      "walk_m": 4156,
+      "walk_min": 55,
+      "walk_blich_m": 3773,
+      "walk_blich_min": 50,
+      "walk_ohel_m": 1698,
+      "walk_ohel_min": 23
+    },
+    {
+      "id": "rg-35k0fv36",
+      "addr": "ארלוזורוב 42",
+      "hood": "שכונת חשמונאים, מרכז העיר א",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6950,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "5",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/35k0fv36",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.081075,
+      "lon": 34.810875,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6950
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם ארלוזורוב–שמחה–המתמיד (רג/1862, מאושרת)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם ארלוזורוב–שמחה–המתמיד (רג/1862, מאושרת)"
+      },
+      "line_m": 2570,
+      "walk_m": 3004,
+      "walk_min": 40,
+      "walk_blich_m": 3820,
+      "walk_blich_min": 51,
+      "walk_ohel_m": 2293,
+      "walk_ohel_min": 31
+    },
+    {
+      "id": "rg-80vjqq5b",
+      "addr": "נורדאו (מספר לא פורסם)",
+      "hood": "שכונת חשמונאים, מרכז העיר א",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6700,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/80vjqq5b",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0838107894737,
+      "lon": 34.8121077368421,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6700
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת (מספר הבית לא פורסם, לכן הבדיקה חלקית). בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010678_20261124180611.jpeg",
+      "line_m": 2603,
+      "walk_m": 3303,
+      "walk_min": 44,
+      "walk_blich_m": 4056,
+      "walk_blich_min": 54,
+      "walk_ohel_m": 1812,
+      "walk_ohel_min": 24
+    },
+    {
+      "id": "rg-xj4e1nse",
+      "addr": "דרך זאב ז'בוטינסקי 135",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/xj4e1nse",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.090443,
+      "lon": 34.819945,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202605/20/2_6/o/y2_1pa_010566_20260520152149.jpeg",
+      "line_m": 3296,
+      "walk_m": 4175,
+      "walk_min": 56,
+      "walk_blich_m": 4595,
+      "walk_blich_min": 61,
+      "walk_ohel_m": 1034,
+      "walk_ohel_min": 14
+    },
+    {
+      "id": "rg-o13ohyjd",
+      "addr": "משה דיין 14",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6500,
+      "rooms": 3,
+      "sqm": "110",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "גג/ פנטהאוז",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/o13ohyjd",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.061843,
+      "lon": 34.824279,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010646_20261126123004.jpeg",
+      "line_m": 4738,
+      "walk_m": 5942,
+      "walk_min": 79,
+      "walk_blich_m": 1259,
+      "walk_blich_min": 17,
+      "walk_ohel_m": 4814,
+      "walk_ohel_min": 64
+    },
+    {
+      "id": "rg-be2tt25c",
+      "addr": "הירדן 92",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6300,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/be2tt25c",
+      "site": "יד2",
+      "extra_url": "https://www.madlan.co.il/listings/GjtPrNMf6Lr",
+      "lat": 32.0647566407767,
+      "lon": 34.8284253883495,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6300
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נווה יהושע והירדן (רג/1255, בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נווה יהושע והירדן (רג/1255, בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/10/2_6/o/o2_6_1_02701_20261210110456.jpg",
+      "line_m": 4866,
+      "walk_m": 5975,
+      "walk_min": 80,
+      "walk_blich_m": 1961,
+      "walk_blich_min": 26,
+      "walk_ohel_m": 4464,
+      "walk_ohel_min": 60
+    },
+    {
+      "id": "rg-ifgu1l1x",
+      "addr": "מנחם יצחק 4",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5000,
+      "rooms": 3,
+      "sqm": "100",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ifgu1l1x",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.090666,
+      "lon": 34.818292,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/09/2_6/o/y2_6pa_010409_20261109191830.jpeg",
+      "line_m": 3142,
+      "walk_m": 3931,
+      "walk_min": 52,
+      "walk_blich_m": 4681,
+      "walk_blich_min": 62,
+      "walk_ohel_m": 880,
+      "walk_ohel_min": 12
+    },
+    {
+      "id": "rg-n6trtckm",
+      "addr": "שדרות ירושלים (מספר לא פורסם)",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5000,
+      "rooms": 3,
+      "sqm": "70",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/n6trtckm",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0746575714286,
+      "lon": 34.8255251071429,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת (מספר הבית לא פורסם, לכן הבדיקה חלקית). בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/10/2_6/o/y2_1pa_010885_20261210191041.jpeg",
+      "line_m": 4113,
+      "walk_m": 4844,
+      "walk_min": 65,
+      "walk_blich_m": 2639,
+      "walk_blich_min": 35,
+      "walk_ohel_m": 3196,
+      "walk_ohel_min": 43
+    },
+    {
+      "id": "rg-0mzcvygi",
+      "addr": "דרך נגבה 53",
+      "hood": "מרום נווה, רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/0mzcvygi",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.070298,
+      "lon": 34.828129,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נגבה 52-56 (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נגבה 52-56 (בהפקדה)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202612/03/2_6/o/y2_1pa_010064_20261203114054.jpeg",
+      "line_m": 4536,
+      "walk_m": 5629,
+      "walk_min": 75,
+      "walk_blich_m": 2347,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3896,
+      "walk_ohel_min": 52
+    },
+    {
+      "id": "rg-lsy40iud",
+      "addr": "ביאליק (מספר לא פורסם)",
+      "hood": "שכונת גפן",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5440,
+      "rooms": 3,
+      "sqm": "71",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/lsy40iud",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0850515075377,
+      "lon": 34.8100716984925,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5440
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי ביאליק (ידע עם / בנימין) – לברר) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי ביאליק (ידע עם / בנימין) – לברר"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/26/2_6/o/y2_1pa_010473_20261126120506.jpeg",
+      "line_m": 2389,
+      "walk_m": 2853,
+      "walk_min": 38,
+      "walk_blich_m": 4361,
+      "walk_blich_min": 58,
+      "walk_ohel_m": 1675,
+      "walk_ohel_min": 22
+    },
+    {
+      "id": "rg-875nuxd0",
+      "addr": "סוקולוב (מספר לא פורסם)",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6500,
+      "rooms": 3,
+      "sqm": "68",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/875nuxd0",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.092278875,
+      "lon": 34.8196956666667,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם סוקולוב / העמל (רג/1822, רג/1916)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם סוקולוב / העמל (רג/1822, רג/1916)"
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/03/2_6/o/y2_3pa_010082_20261103113850.jpeg",
+      "line_m": 3292,
+      "walk_m": 4147,
+      "walk_min": 55,
+      "walk_blich_m": 4810,
+      "walk_blich_min": 64,
+      "walk_ohel_m": 765,
+      "walk_ohel_min": 10
+    },
+    {
+      "id": "rg-0wsjtiyy",
+      "addr": "הרא\"ה 275",
+      "hood": "אזור הבילויים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5000,
+      "rooms": 3,
+      "sqm": "65",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/0wsjtiyy",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.063738,
+      "lon": 34.82366,
+      "coord_source": "מיקום מתוך מודעת יד2",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5000
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/30/2_6/o/y2_1pa_010093_20261130195621.jpeg",
+      "line_m": 4563,
+      "walk_m": 5654,
+      "walk_min": 75,
+      "walk_blich_m": 1266,
+      "walk_blich_min": 17,
+      "walk_ohel_m": 4526,
+      "walk_ohel_min": 60
+    },
+    {
+      "id": "rg-ou6exn2k",
+      "addr": "דרך זאב ז'בוטינסקי (מספר לא פורסם)",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5600,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "3",
+      "ad": "תיווך",
+      "posted": "לא ידוע",
+      "cond": "לא צוין",
+      "url": "https://www.yad2.co.il/realestate/item/tel-aviv-area/ou6exn2k",
+      "site": "יד2",
+      "extra_url": null,
+      "lat": 32.0868888834356,
+      "lon": 34.8127594785276,
+      "coord_source": "מיקום מתוך מודעת יד2 – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5600
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת (מספר הבית לא פורסם, לכן הבדיקה חלקית). בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://img.yad2.co.il/Pic/202611/24/2_6/o/y2_1pa_010222_20261124113610.jpeg",
+      "line_m": 2618,
+      "walk_m": 3236,
+      "walk_min": 43,
+      "walk_blich_m": 4301,
+      "walk_blich_min": 57,
+      "walk_ohel_m": 1363,
+      "walk_ohel_min": 18
+    },
+    {
+      "id": "rgm-ZK0aDUqXZPw",
+      "addr": "אבא הלל 150",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5300,
+      "rooms": 3,
+      "sqm": "78",
+      "floor": "1",
+      "ad": "תיווך",
+      "posted": "2026-12-10",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/ZK0aDUqXZPw",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.0953909,
+      "lon": 34.8201597,
+      "coord_source": "מיקום מתוך מודעת מדלן – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5300
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי אבא הלל – חרות (בהפקדה/מאושר)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי אבא הלל – חרות (בהפקדה/מאושר)"
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp//bulletins/ea4c968a-d78c-466b-95d0-f44ff5ecdbc2-addb9238-3818-43ce-b2ad-912d49d38169.jpg",
+      "line_m": 3396,
+      "walk_m": 4088,
+      "walk_min": 55,
+      "walk_blich_m": 5342,
+      "walk_blich_min": 71,
+      "walk_ohel_m": 425,
+      "walk_ohel_min": 6
+    },
+    {
+      "id": "rgm-zguYb7h4hYF",
+      "addr": "רש\"י 13",
+      "hood": "נחלת גנים",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5700,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "0",
+      "ad": "תיווך",
+      "posted": "2026-12-09",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/zguYb7h4hYF",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.090996425,
+      "lon": 34.817926549999996,
+      "coord_source": "מיקום מתוך מודעת מדלן",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5700
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי רש\"י – אבא הלל (בהפקדה/מאושר)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי רש\"י – אבא הלל (בהפקדה/מאושר)"
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp//bulletins/IMG_0024-9bc760f3-bee8-40a5-b9a7-677d660192aa.png",
+      "line_m": 3111,
+      "walk_m": 4080,
+      "walk_min": 54,
+      "walk_blich_m": 4752,
+      "walk_blich_min": 63,
+      "walk_ohel_m": 814,
+      "walk_ohel_min": 11
+    },
+    {
+      "id": "rgm-ktX7BZHpcXu",
+      "addr": "דרך בן גוריון 81",
+      "hood": "שכונת הלל",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "2",
+      "ad": "פרטי",
+      "posted": "2026-10-18",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/ktX7BZHpcXu",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.084792,
+      "lon": 34.8222407,
+      "coord_source": "מיקום מתוך מודעת מדלן",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp/bulletins/1-bb62da9c-f10b-4670-ab9e-f5245b456556.jpg",
+      "line_m": 3529,
+      "walk_m": 4453,
+      "walk_min": 59,
+      "walk_blich_m": 3914,
+      "walk_blich_min": 52,
+      "walk_ohel_m": 1740,
+      "walk_ohel_min": 23
+    },
+    {
+      "id": "rgm-I0d284aXTpj",
+      "addr": "מיכאל 25",
+      "hood": "רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 5500,
+      "rooms": 3,
+      "sqm": "75",
+      "floor": "6",
+      "ad": "פרטי",
+      "posted": "2026-07-12",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/I0d284aXTpj",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.07056137989659,
+      "lon": 34.82775129173874,
+      "coord_source": "מיקום מתוך מודעת מדלן",
+      "coord_unverified": false,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 5500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "נבדק לפי רחוב ומספר בית מול רשימת התכניות הציבורית ברמת גן; לא נמצאה תכנית פינוי-בינוי מאושרת/מופקדת שכוללת את הכתובת. בקשות היתר/תמ\"א 38 ותיאור המודעה לא נבדקו."
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp/bulletins/1000115028-ed6523a2-2a44-487e-9175-61ab945a4071.jpg",
+      "line_m": 4491,
+      "walk_m": 5499,
+      "walk_min": 73,
+      "walk_blich_m": 2330,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3781,
+      "walk_ohel_min": 50
+    },
+    {
+      "id": "rgm-J1LDj1kb1d3",
+      "addr": "דרך נגבה 49",
+      "hood": "רמת יצחק",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 4500,
+      "rooms": 3,
+      "sqm": "80",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "2026-11-29",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/J1LDj1kb1d3",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.0703143,
+      "lon": 34.82775549999999,
+      "coord_source": "מיקום מתוך מודעת מדלן – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 4500
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחם נגבה 52-56 (בהפקדה)) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחם נגבה 52-56 (בהפקדה)"
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp/bulletins/917362705_122305116482059762_5976228131551426323_n_(1)-4ccb9394-959b-42dc-a02d-f3dc1fc214dd.jpg",
+      "line_m": 4504,
+      "walk_m": 5594,
+      "walk_min": 75,
+      "walk_blich_m": 2312,
+      "walk_blich_min": 31,
+      "walk_ohel_m": 3839,
+      "walk_ohel_min": 51
+    },
+    {
+      "id": "rgm-EWt1D75DLTZ",
+      "addr": "ביאליק 57",
+      "hood": "החשמונאים (מרכז העיר א')",
+      "city": "רמת גן",
+      "area": "rg",
+      "price": 6800,
+      "rooms": 3,
+      "sqm": "85",
+      "floor": "2",
+      "ad": "תיווך",
+      "posted": "2026-10-12",
+      "cond": "לא צוין",
+      "url": "https://www.madlan.co.il/listings/EWt1D75DLTZ",
+      "site": "מדלן",
+      "extra_url": null,
+      "lat": 32.08438860230918,
+      "lon": 34.813079296466675,
+      "coord_source": "מיקום מתוך מודעת מדלן – ללא מספר בית מדויק, משוער",
+      "coord_unverified": true,
+      "first_seen": "2026-12-11",
+      "status": "active",
+      "price_history": [
+        {
+          "date": "2026-12-11",
+          "price": 6800
+        }
+      ],
+      "building_check": {
+        "status": "לא נמצא",
+        "source_url": "https://xn--5dbhbnbbb4ce7a.xn--4dbrk0ce/tochniyot/ramat-gan",
+        "checked_at": "2026-12-11",
+        "note": "לא נמצאה תכנית פינוי-בינוי שכוללת את הכתובת במפורש, אבל ברחוב יש תכנית התחדשות (מתחמי ביאליק (ידע עם / בנימין) – לברר) – לא ידוע אם הבניין כלול, כדאי לברר.",
+        "nearby_plan": "מתחמי ביאליק (ידע עם / בנימין) – לברר"
+      },
+      "image": "https://images2.madlan.co.il/t:nonce:v=5;resize:height=328;convert:type=webp//bulletins/WhatsApp_Image_2026-10-12_at_16.11.43-30a34b2c-0aee-441a-9022-943f6c684248.jpeg",
+      "line_m": 2681,
+      "walk_m": 3253,
+      "walk_min": 43,
+      "walk_blich_m": 3995,
+      "walk_blich_min": 53,
+      "walk_ohel_m": 1704,
+      "walk_ohel_min": 23
     }
   ]
 }

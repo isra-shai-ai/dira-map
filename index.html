@@ -139,7 +139,7 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
     <div class="small" style="color:var(--mute);margin-bottom:2px">משקל כל רכיב בציון ההתאמה (0–100). נשמר במכשיר הזה.</div>
     <label><span>💰 מחיר</span><input type="range" min="0" max="100" step="5" data-w="price"><b></b></label>
     <label><span>🛠 מצב הדירה</span><input type="range" min="0" max="100" step="5" data-w="cond"><b></b></label>
-    <label><span>🚶 הליכה לבית הספר</span><input type="range" min="0" max="100" step="5" data-w="walk"><b></b></label>
+    <label><span id="wLbl">🚶 הליכה לבית הספר</span><input type="range" min="0" max="100" step="5" data-w="walk"><b></b></label>
     <label><span>🏢 ממ"ד/מעלית/חניה</span><input type="range" min="0" max="100" step="5" data-w="amen"><b></b></label>
     <div class="io"><button id="btnWReset">איפוס משקלות</button><button id="btnExp">⤓ ייצוא סטטוסים</button><button id="btnImp">⤒ ייבוא</button><input type="file" id="impFile" accept="application/json,.json" hidden></div>
   </div>
@@ -157,9 +157,18 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
   const fmt = n => n.toLocaleString('en-US');
   const km = m => m < 1000 ? m + " מ'" : (m/1000).toFixed(1) + ' ק"מ';
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  /* ---------- יעד ההליכה: בית הספר (ברירת מחדל) או תיכון בליך / אהל שם לפי מסנן האזור ---------- */
+  const SCH = M.schools || {};
+  const TGT = {ta:{short:'', sort:'מרחק לבית הספר', walk:'הליכה לבית הספר', cap:15},
+               blich:{short:' לבליך', sort:'מרחק לבליך', walk:'הליכה לבליך', cap:20},
+               ohel:{short:' לאהל שם', sort:'מרחק לאהל שם', walk:'הליכה לאהל שם', cap:20}};
+  let tgt = 'ta';
+  const wk = (l, t) => { t = t || tgt;
+    if (t !== 'ta' && l['walk_' + t + '_min'] != null) return {min:l['walk_' + t + '_min'], m:l['walk_' + t + '_m']};
+    return {min:l.walk_min, m:l.walk_m}; };
   const isNew = l => M.prev_updated_at ? l.first_seen > M.prev_updated_at.slice(0,10) : false;
   const arnona = l => { const m = (l.notes||'').match(/ארנונה\s*([\d,]+)/); return m ? m[1] + ' ₪' : 'לא צוין'; };
-  const gmaps = l => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(/\(/.test(l.addr) ? l.lat + ',' + l.lon : l.addr + ', תל אביב');
+  const gmaps = l => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(/\(/.test(l.addr) ? l.lat + ',' + l.lon : l.addr + ', ' + (l.city || 'תל אביב'));
   const dmy = s => { const [y,m,d] = String(s).slice(0,10).split('-'); return +d + '.' + +m + '.' + y; };
   const median = a => { const b = [...a].sort((x,y)=>x-y), n = b.length; return n ? (n % 2 ? b[(n-1)/2] : (b[n/2-1] + b[n/2]) / 2) : null; };
   const LS = { get(k, d){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }, set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
@@ -168,11 +177,14 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 
   /* ---------- 1. price vs market ---------- */
   const MK = M.market || {}, RULE = M.market_rule || {below:.9, above:1.1};
+  const grp = l => l.area === 'rg' ? 'rg' : 'ta';
+  const peerMed = {}, peerN = {};
+  ['rg','ta'].forEach(g => { const a = all.filter(l => grp(l) === g); peerN[g] = a.length; peerMed[g] = median(a.map(l => l.price)); });
   const mapMedian = median(all.map(l => l.price));
   function market(l){
     const m = MK[l.hood] || MK[l.city];
     const real = m && m.median;
-    const ref = real ? m.median : mapMedian;
+    const ref = real ? m.median : (peerMed[grp(l)] || mapMedian);
     const r = l.price / ref, cls = r < RULE.below ? 0 : r > RULE.above ? 2 : 1;
     return {cls, pct: Math.round((r - 1) * 100), ref, real: !!real, m,
       label: ['מתחת לשוק','סביב השוק','מעל השוק'][cls] + (real ? '' : ' (ביחס לדירות במפה)')};
@@ -198,7 +210,7 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
   function parts(l){ return {
     price: Math.max(0, Math.min(1, (pmax - l.price) / (pmax - pmin))),
     cond: condScore(l),
-    walk: Math.max(0, Math.min(1, (60 - l.walk_min) / 50)),
+    walk: Math.max(0, Math.min(1, (60 - wk(l).min) / 50)),
     amen: amenScore(l) }; }
   function score(l){ const p = parts(l); let s = 0, t = 0; for (const k in WDEF){ s += W[k] * p[k]; t += W[k]; } return t ? Math.round(100 * s / t) : 0; }
   /* ---------- 4. building check ---------- */
@@ -228,13 +240,18 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 
   const map = L.map('map', {zoomControl:true, zoomSnap:0.25});
   const fitAll = () => map.fitBounds(L.latLngBounds(all.map(l => [l.lat,l.lon]).concat([[M.school.lat,M.school.lon]])), {padding:[22,22], animate:false});
-  fitAll();
+  const fitTa = () => map.fitBounds(L.latLngBounds(all.filter(l => l.area !== 'rg' || l.walk_min <= 50).map(l => [l.lat,l.lon]).concat([[M.school.lat,M.school.lon]])), {padding:[22,22], animate:false});
+  fitTa();
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
-  L.circle([M.school.lat, M.school.lon], {radius:1000, color:'#111', weight:1.5, dashArray:'6 6', fill:true, fillOpacity:.04}).addTo(map);
-  L.marker([M.school.lat, M.school.lon], {icon:L.divIcon({className:'', html:'<div class="lbl school">🏫 בית הספר</div>', iconSize:null, iconAnchor:[30,-6]}), zIndexOffset:900}).addTo(map).bindTooltip(M.school.name);
+  const schoolLayer = (lat, lon, label, tip) => L.layerGroup([
+    L.circle([lat, lon], {radius:1000, color:'#111', weight:1.5, dashArray:'6 6', fill:true, fillOpacity:.04, interactive:false}),
+    L.marker([lat, lon], {icon:L.divIcon({className:'', html:'<div class="lbl school">🏫 '+label+'</div>', iconSize:null, iconAnchor:[30,-6]}), zIndexOffset:900}).bindTooltip(tip)]);
+  const SL = {ta:schoolLayer(M.school.lat, M.school.lon, 'בית הספר', M.school.name)};
+  for (const k of ['blich','ohel']) if (SCH[k]) SL[k] = schoolLayer(SCH[k].lat, SCH[k].lon, SCH[k].name, SCH[k].name);
+  SL.ta.addTo(map);
 
   const marks = {}; let sel = null;
   function pinHtml(l, s){ const st = STAT[l.id];
@@ -264,7 +281,7 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
     const mkTxt = (mk.pct===0 ? 'כמו ' : Math.abs(mk.pct)+'% '+(mk.pct<0?'מתחת ל':'מעל ל')) + 'חציון ' + fmt(Math.round(mk.ref)) + ' ₪' + (mk.real ? '' : ' (ביחס לדירות במפה)') +
       '<span class="sm">'+(mk.real ? 'חציון '+m.n+' מודעות 3 חד׳ ב'+A(m.url,'Realta')+(m.alias?' ('+esc(m.alias)+')':'')+', '+dmy(m.fetched)+
         (m.refs||[]).filter(r=>r.url).map(r => '<br>עוד: '+A(r.url, esc(r.label))+(r.value?' – '+fmt(r.value)+' ₪':'')).join('')
-        : 'אין נתון שכונתי אמין'+(m && m.note ? ' ('+esc(m.note)+')' : '')+' – חציון '+all.length+' הדירות במפה')+'</span>';
+        : 'אין נתון שכונתי אמין'+(m && m.note ? ' ('+esc(m.note)+')' : '')+' – חציון '+(peerN[grp(l)] || all.length)+' הדירות באזור במפה')+'</span>';
     const hTxt = h.map(x => '<bdi>'+fmt(x.price)+' ₪</bdi> ('+dmy(x.date)+')').join(' ← ');
     const scTxt = sc + ' מתוך 100<span class="sm">מחיר '+Math.round(pp.price*100)+' · מצב '+Math.round(pp.cond*100)+' · הליכה '+Math.round(pp.walk*100)+' · ממ"ד/מעלית/חניה '+Math.round(pp.amen*100)+'</span>';
     const bcTxt = esc(bc.status) + (bc.status==='לא נמצא' ? ' (לא אומת שאין)' : '') + (bc.nearby_plan ? '<span class="sm">תכנית סמוכה: '+esc(bc.nearby_plan)+'</span>' : '') +
@@ -276,7 +293,7 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
       (ord.length > 1 && i >= 0 ? '<div class="nav" dir="ltr"><button data-nav="1" aria-label="הבאה"'+(i===ord.length-1?' disabled':'')+'>‹</button><span>'+(i+1)+'/'+ord.length+'</span><button data-nav="-1" aria-label="הקודמת"'+(i===0?' disabled':'')+'>›</button></div>' : '')+
       '<div class="hd">'+(l.image ? '<img class="th" src="'+esc(l.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : '')+
       '<div class="tt"><h2>'+esc(l.addr)+'</h2><div class="hood">'+esc(l.hood)+'</div></div></div>'+
-      '<div class="price"><b>'+fmt(l.price)+' ₪</b><span class="meta">ציון '+sc+' · '+l.walk_min+' דק׳ הליכה · '+esc(l.sqm)+' מ"ר</span></div>'+
+      '<div class="price"><b>'+fmt(l.price)+' ₪</b><span class="meta">ציון '+sc+' · '+wk(l).min+' דק׳ הליכה'+TGT[tgt].short+' · '+esc(l.sqm)+' מ"ר</span></div>'+
       (tg.length ? '<div class="tags">'+tg.map(x => '<span class="tag">'+x+'</span>').join('')+'</div>' : '')+
       stb+
       '<details'+(detOpen?' open':'')+'><summary>פרטים נוספים</summary><dl>'+
@@ -289,7 +306,9 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
         row('ארנונה', arnona(l))+
         row('מצב', esc(l.cond||'—'))+
         row('הערות', esc(l.notes||'—'))+
+        (tgt === 'ta' ? '' : row('לתיכון '+esc(SCH[tgt].name.replace('תיכון ','')), wk(l).min+' דק׳ הליכה ('+km(wk(l).m)+')'))+
         row('לבית הספר', l.walk_min+' דק׳ הליכה ('+km(l.walk_m)+')')+
+        ['blich','ohel'].filter(t => t !== tgt && l['walk_'+t+'_min'] != null && SCH[t]).map(t => row('ל'+esc(SCH[t].name), l['walk_'+t+'_min']+' דק׳ הליכה ('+km(l['walk_'+t+'_m'])+')')).join('')+
         (kids ? row('גני שעשועים', play400[l.id]+' במרחק עד 400 מ\'') : '')+
         (railSt.length ? (s => s ? row('רכבת קלה', s) : '')(railRow(l)) : '')+
         row('מפרסם', esc(l.ad))+
@@ -381,22 +400,43 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
     const st = STAT[l.id] || 'none';
     if (fStat.value !== 'all' && fStat.value !== st) return false;
     if (hideNo && st === 'no' && fStat.value !== 'no') return false;
-    return areaOk(l) && (!walk15 || l.walk_min <= 15) && (!onlyDrop || drop(l) > 0);
+    return areaOk(l) && (!walk15 || wk(l).min <= TGT[tgt].cap) && (!onlyDrop || drop(l) > 0);
   }
   function order(){
-    const by = {price:(a,b) => a.price - b.price || a.walk_m - b.walk_m, dist:(a,b) => a.walk_m - b.walk_m, score:(a,b) => score(b) - score(a) || a.price - b.price}[fSort.value];
+    const by = {price:(a,b) => a.price - b.price || wk(a).m - wk(b).m, dist:(a,b) => wk(a).m - wk(b).m, score:(a,b) => score(b) - score(a) || a.price - b.price}[fSort.value];
     return all.filter(visible).sort(by);
   }
   function renderRows(keepSel){
     const v = order();
     $('cnt').textContent = v.length + ' מתוך ' + all.length;
     rows.innerHTML = v.length ? v.map(l => { const st = STAT[l.id], dr = drop(l), mk = market(l);
-      return '<div class="row'+(l.id===sel?' sel':'')+'" data-id="'+l.id+'">'+(l.image ? '<img class="th" src="'+esc(l.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'th\'}))">' : '<span class="th"></span>')+'<div class="a"><b>'+(isNew(l)?'<span class="badge">חדש</span>':'')+(dr?'<span class="drop">ירד '+fmt(dr)+'</span>':'')+(st?'<span class="sd" style="background:'+ST[st].c+'"></span>':'')+esc(l.addr)+'</b><div>'+esc(l.hood)+' · '+l.walk_min+' דק׳ הליכה · '+['מתחת לשוק','סביב השוק','מעל השוק'][mk.cls]+(l.building_check&&l.building_check.status==='תמ"א 38'?' · תמ"א 38':'')+'</div></div><span class="s" title="ציון התאמה">'+score(l)+'</span><div class="p">'+fmt(l.price)+' ₪</div></div>'; }).join('')
+      return '<div class="row'+(l.id===sel?' sel':'')+'" data-id="'+l.id+'">'+(l.image ? '<img class="th" src="'+esc(l.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{className:\'th\'}))">' : '<span class="th"></span>')+'<div class="a"><b>'+(isNew(l)?'<span class="badge">חדש</span>':'')+(dr?'<span class="drop">ירד '+fmt(dr)+'</span>':'')+(st?'<span class="sd" style="background:'+ST[st].c+'"></span>':'')+esc(l.addr)+'</b><div>'+esc(l.hood)+' · '+wk(l).min+' דק׳ הליכה'+TGT[tgt].short+' · '+['מתחת לשוק','סביב השוק','מעל השוק'][mk.cls]+(l.building_check&&l.building_check.status==='תמ"א 38'?' · תמ"א 38':'')+'</div></div><span class="s" title="ציון התאמה">'+score(l)+'</span><div class="p">'+fmt(l.price)+' ₪</div></div>'; }).join('')
       : '<div class="row" style="color:var(--mute)">אין דירות שמתאימות לסינון</div>';
     for (const l of all){ const m = marks[l.id]; const on = visible(l) || l.id === sel; if (on && !map.hasLayer(m)) m.addTo(map); if (!on && map.hasLayer(m)) map.removeLayer(m); }
   }
   rows.addEventListener('click', e => { const r = e.target.closest('.row[data-id]'); if (r) select(r.dataset.id, true); });
-  fArea.onchange = () => renderRows(); fSort.onchange = () => renderRows(); fStat.onchange = () => renderRows();
+  const sortOpt = fSort.querySelector('option[value="dist"]');
+  function setTarget(){
+    const v = fArea.value, t = (v === 'blich' || v === 'ohel') && SCH[v] ? v : 'ta', changed = t !== tgt;
+    tgt = t;
+    for (const k in SL) { const on = k === tgt; if (on && !map.hasLayer(SL[k])) SL[k].addTo(map); if (!on && map.hasLayer(SL[k])) map.removeLayer(SL[k]); }
+    sortOpt.textContent = 'מיון: ' + TGT[tgt].sort;
+    fWalk.textContent = 'עד ' + TGT[tgt].cap + ' דקות הליכה' + TGT[tgt].short;
+    $('wLbl').textContent = '🚶 ' + TGT[tgt].walk;
+    return changed;
+  }
+  function onArea(){
+    const changed = setTarget();
+    renderRows();
+    if (changed || tgt !== 'ta') {
+      const pts = all.filter(visible).map(l => [l.lat, l.lon]);
+      const sc = tgt === 'ta' ? M.school : SCH[tgt];
+      if (tgt === 'ta') fitTa(); else if (pts.length) map.fitBounds(L.latLngBounds(pts.concat([[sc.lat, sc.lon]])), {padding:[40,40], animate:false, maxZoom:16});
+    }
+    if (sel && card.classList.contains('open')) { const l = all.find(x => x.id === sel); if (l) { const top = card.scrollTop; card.innerHTML = cardHtml(l); card.scrollTop = top; } }
+    refreshIcons();
+  }
+  fArea.onchange = onArea; fSort.onchange = () => renderRows(); fStat.onchange = () => renderRows();
   fWalk.onclick = () => { walk15 = !walk15; fWalk.classList.toggle('on', walk15); renderRows(); };
   fDrop.onclick = () => { onlyDrop = !onlyDrop; fDrop.classList.toggle('on', onlyDrop); renderRows(); };
   fHideNo.onclick = () => { hideNo = !hideNo; LS.set('dira.hideNo', hideNo); fHideNo.classList.toggle('on', hideNo); renderRows(); };
@@ -449,7 +489,8 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
   $('btnList').onclick = () => { card.classList.remove('open'); panel.classList.toggle('open'); };
   $('btnClose').onclick = () => panel.classList.remove('open');
   renderRows();
-  window.__dira = {select, go, order, map, all, score, market, setStat:(id,v)=>{ setStat(id,v); refreshIcons(); renderRows(); }, toggleKids, toggleRail};
+  setTarget();
+  window.__dira = {select, wk, tgtNow:() => tgt, go, order, map, all, score, market, setStat:(id,v)=>{ setStat(id,v); refreshIcons(); renderRows(); }, toggleKids, toggleRail};
   const q = new URLSearchParams(location.search);
   if (q.get('kids')) toggleKids(true);
   toggleRail(q.get('rail') !== '0');
