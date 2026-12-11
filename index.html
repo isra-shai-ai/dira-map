@@ -121,7 +121,7 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 <div id="map"></div>
 <div id="panel">
   <div class="bar">
-    <select id="fArea"><option value="all">כל האזורים</option><option value="north">צפון חדש וסביבה</option><option value="aviv">רמת אביב ואפקה</option><option value="oldnorth">הצפון הישן</option><option value="center">לב העיר</option><option value="rg">רמת גן וגבעתיים</option></select>
+    <select id="fArea"><option value="all">כל האזורים</option><option value="north">צפון חדש וסביבה</option><option value="aviv">רמת אביב ואפקה</option><option value="oldnorth">הצפון הישן</option><option value="center">לב העיר</option><option value="rg">רמת גן וגבעתיים</option><option value="blich">שכונות בליך</option><option value="ohel">שכונות אהל שם</option></select>
     <button id="fWalk">עד 15 דקות הליכה</button>
     <select id="fSort"><option value="price">מיון: מחיר</option><option value="dist">מיון: מרחק לבית הספר</option><option value="score">מיון: ציון התאמה</option></select>
     <span id="cnt" style="font-size:12px;color:var(--mute)"></span>
@@ -350,11 +350,38 @@ button.on{background:var(--acc);border-color:var(--acc);color:#fff}
   const fArea = $('fArea'), fWalk = $('fWalk'), fSort = $('fSort'), fDrop = $('fDrop'), fHideNo = $('fHideNo'), fStat = $('fStat'), fKids = $('fKids');
   let walk15 = false, onlyDrop = false, hideNo = LS.get('dira.hideNo', true);
   fHideNo.classList.toggle('on', hideNo);
+  /* אזורי רישום משוערים לתיכונים ברמת גן (לפי שכונות הזנה; לאימות מול העירייה) */
+  const ZONES = {
+    blich: {names:['מרום נווה','רמת יצחק','רמת חן','מורדי הגטאות','הבילויים','בילויים','נטעים','אביגור','נווה יהושע'],
+            box:[32.034, 32.0675, 34.812, 34.843]},
+    ohel:  {names:['נחלת גנים','גפן','חשמונאים','יהלום','יהל"ם','יהל״ם','שיכון ותיקים','ותיקים','המנחיל','מרכז צפון'],
+            box:[32.0775, 32.100, 34.8035, 34.824]}
+  };
+  const zoneText = l => ((l.hood || '') + ' | ' + (l.addr || '')).replace(/[\u05F3\u05F4'’`]/g, '"');
+  function inZone(l, key){
+    if (l.city !== 'רמת גן') return false;          // רק רמת גן (לא גבעתיים / תל אביב)
+    const z = ZONES[key], t = zoneText(l);
+    if (z.names.some(n => t.includes(n))) return true;
+    if (Object.values(ZONES).some(o => o.names.some(n => t.includes(n)))) return false;  // משויכת לאזור השני
+    const h = l.hood || '';
+    if (key === 'ohel' && /(^|[\s\/])הלל($|[\s\/])/.test(h) && !h.includes('אבא הלל')) return true;
+    if (!h || /^רמת גן$/.test(h.trim())) {
+      if (l.lat == null || l.lon == null) return false;
+      const [a, b, c, d] = z.box; return l.lat >= a && l.lat <= b && l.lon >= c && l.lon <= d;
+    }
+    return false;
+  }
+  function areaOk(l){
+    const v = fArea.value;
+    if (v === 'all') return true;
+    if (ZONES[v]) return inZone(l, v);
+    return l.area === v;
+  }
   function visible(l){
     const st = STAT[l.id] || 'none';
     if (fStat.value !== 'all' && fStat.value !== st) return false;
     if (hideNo && st === 'no' && fStat.value !== 'no') return false;
-    return (fArea.value === 'all' || l.area === fArea.value) && (!walk15 || l.walk_min <= 15) && (!onlyDrop || drop(l) > 0);
+    return areaOk(l) && (!walk15 || l.walk_min <= 15) && (!onlyDrop || drop(l) > 0);
   }
   function order(){
     const by = {price:(a,b) => a.price - b.price || a.walk_m - b.walk_m, dist:(a,b) => a.walk_m - b.walk_m, score:(a,b) => score(b) - score(a) || a.price - b.price}[fSort.value];
